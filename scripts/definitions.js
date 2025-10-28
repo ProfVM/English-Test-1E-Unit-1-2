@@ -43,7 +43,7 @@ const QMAKE_SEND_WEBAPP = 4;
 const QMAKE_SEND_NODEJS = 5;
 const QMAKE_SEND_NODEJS_LOCAL = 6;  
 
-const QUIZ_KEYWORD = "ony9q9Pe0YK23QmF";
+const QUIZ_KEYWORD = "AdnQxBUfI5ejUAdo";
 
 const USER_LOGIN_ANONYMOUS = "Anonymous";
 const USER_EMAIL_ANONYMOUS = "anonymous@anonymous.nowhere";
@@ -56,7 +56,7 @@ const RETRY_TIMEOUT = 2000;  // 2 seconds
 const options =
 {
 	name:"Unit 1-2 Class Test",
-	title: "English Class Test unit 1-2 1ªE",
+	title: "English Class Test unit 1-2 1E",
 	description: "English Class Test Unit 1-2       1 E",
 	id: 0,
 	numOfQuestions: 6,
